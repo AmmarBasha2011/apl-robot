@@ -1,18 +1,19 @@
 {
-  "name": "robot",
-  "version": "1.0.0",
-  "title": "مكتبة robot للغة APL",
-  "description": "إطار اختبار الكلمات المفتاحية. كلمات عربية للغة APL تلف حزمة robot.",
-  "entry": "robot_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "robotframework"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "robot"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-robot"
+ "name": "robot",
+ "version": "1.0.0",
+ "title": "مكتبة robot للغة APL",
+ "description": "إطار اختبار الكلمات المفتاحية. كلمات عربية للغة APL تلف حزمة robot.",
+ "entry": "robot_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "robotframework"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "robot"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-robot",
+ "package": "robot"
 }
